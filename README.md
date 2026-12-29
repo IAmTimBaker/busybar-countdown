@@ -31,7 +31,7 @@ To open it from the bar, turn the mode selector to Apps. Press Back to leave it;
 | Event name | Shown above the countdown. A long name scrolls. Left empty, it is the theme's name. |
 | Theme | The scene, the colors and the message at the end. |
 | Style | Animated, or Simple: the same picture held still. The finish is animated in both. |
-| Month, Day, Year, Time | When it happens (2026 to 2057), on the clock of the bar's time zone. |
+| Month, Day, Year, Time | When it happens on the clock of the bar's time zone. |
 
 ## Good to know
 
