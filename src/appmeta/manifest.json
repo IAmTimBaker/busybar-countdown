@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.iamtimbaker.countdown",
+  "name": "Countdown",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Counts down to any event, with a scene to match",
+  "author": "Tim",
+  "heap_size_kib": 256
+}
